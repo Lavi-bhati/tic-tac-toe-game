@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #87B38D;
+    text-align: center;  /* to align the text in center */
+
+}
+.container{
+    height: 80vh;  /* it will have 80 percent of page */
+    display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     align-items: center;
+}
+.game{
+
+    height: 60vmin;  /*1 perecnt of the viweport smaller dimension */
+     width: 60vmin;
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     align-items: center;
+     gap: 1.5vmin;
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1 rem rgba(0,0,0,0.9);
+    font-size: 8vmin;
+    color: #DD9296;
+}
+#reset {
+    padding: 1rem;
+    font-size: 1.6rem;
+    background-color: #F2B7C6;
+}
+.msgcontainer{
+     margin-top: 2rem;
+     height: 20vmin;
+}
+#msg{
+    font-size: 8vmin;
+    font-weight: bold;
+}
+#nw{
+    padding: 1rem;
+  font-size: 1.2rem;
+       background-color: #F2B7C6;
+}
+.hide{
+    display: none;
+}
